@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetCoreRateLimit" Version="5.0.0" />
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.28" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CloudPBX.Domain\CloudPBX.Domain.csproj" />
+    <ProjectReference Include="..\CloudPBX.Application\CloudPBX.Application.csproj" />
+    <ProjectReference Include="..\CloudPBX.Infrastructure\CloudPBX.Infrastructure.csproj" />
+    <ProjectReference Include="..\CloudPBX.SipCore\CloudPBX.SipCore.csproj" />
+    <ProjectReference Include="..\CloudPBX.PbxEngine\CloudPBX.PbxEngine.csproj" />
+    <ProjectReference Include="..\CloudPBX.IvrEngine\CloudPBX.IvrEngine.csproj" />
+    <ProjectReference Include="..\CloudPBX.QueueEngine\CloudPBX.QueueEngine.csproj" />
+    <ProjectReference Include="..\CloudPBX.BillingEngine\CloudPBX.BillingEngine.csproj" />
+    <ProjectReference Include="..\CloudPBX.CrmIntegration\CloudPBX.CrmIntegration.csproj" />
+    <ProjectReference Include="..\CloudPBX.WebhookEngine\CloudPBX.WebhookEngine.csproj" />
+    <ProjectReference Include="..\CloudPBX.ReportingEngine\CloudPBX.ReportingEngine.csproj" />
+    <ProjectReference Include="..\CloudPBX.AiModule\CloudPBX.AiModule.csproj" />
+    <ProjectReference Include="..\CloudPBX.SecurityModule\CloudPBX.SecurityModule.csproj" />
+  </ItemGroup>
+
+</Project>

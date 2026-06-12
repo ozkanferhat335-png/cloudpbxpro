@@ -1,0 +1,6 @@
+@CloudPBX.API_HostAddress = http://localhost:5197
+
+GET {{CloudPBX.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
